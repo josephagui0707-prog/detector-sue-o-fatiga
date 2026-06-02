@@ -1,0 +1,112 @@
+.resultCard {
+  padding: 2rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  transition: all 0.5s ease;
+  border: 2px solid transparent;
+}
+
+.resultEmoji {
+  font-size: 4rem;
+  animation: bounce 1s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.resultTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.resultMessage {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.resultAdvice {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.adviceIcon {
+  font-size: 1.2rem;
+}
+
+.waiting {
+  background: #2d2d44;
+  border-color: #4a4a6a;
+}
+
+.waiting .resultEmoji {
+  animation: none;
+}
+
+.high {
+  background: linear-gradient(135deg, #064e3b 0%, #065f46 100%);
+  border-color: #00ff88;
+}
+
+.high .resultTitle {
+  color: #00ff88;
+}
+
+.low {
+  background: linear-gradient(135deg, #713f12 0%, #78350f 100%);
+  border-color: #fbbf24;
+}
+
+.low .resultTitle {
+  color: #fbbf24;
+}
+
+.fatigue {
+  background: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%);
+  border-color: #dc2626;
+}
+
+.fatigue .resultTitle {
+  color: #dc2626;
+}
+
+@media (max-width: 640px) {
+  .resultCard {
+    padding: 1.5rem;
+  }
+
+  .resultEmoji {
+    font-size: 3rem;
+  }
+
+  .resultTitle {
+    font-size: 1.25rem;
+  }
+
+  .resultMessage {
+    font-size: 0.9rem;
+  }
+
+  .resultAdvice {
+    font-size: 0.85rem;
+    padding: 0.75rem;
+  }
+}
